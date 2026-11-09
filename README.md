@@ -46,9 +46,8 @@
   Technical blog & personal site  
   → [davidalvarezp.com](https://davidalvarezp.com)
 
-- **SysAdmin & CyberSec Docs**  
-  Technical documentation on hardening, infrastructure and security  
-  → [docs.davidalvarezp.com](https://docs.davidalvarezp.com)
+- **Websec-Audit**  
+  → [github.com/davidalvarezp/websec-audit](https://github.com/davidalvarezp/websec-audit)
 
 ---
 
