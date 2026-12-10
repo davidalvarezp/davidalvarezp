@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-label="Secure by design · Simple by default · Reliable by necessity">
+<title>Secure by design · Simple by default · Reliable by necessity</title>
+<style>
+.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;}
+.sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cursor{animation:blink 1.05s step-end infinite;}
+</style>
+
+<defs>
+  <clipPath id="fc"><rect x="1" y="1" width="998" height="158" rx="18"/></clipPath>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#16202B"/></pattern>
+  <linearGradient id="fadeH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.12" stop-color="#fff" stop-opacity="1"/>
+    <stop offset="0.88" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <mask id="fm"><rect width="1000" height="160" fill="url(#fadeH)"/></mask>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2EE6A6"/><stop offset="1" stop-color="#6C8CFF"/></linearGradient>
+  <filter id="g" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#fc)">
+  <rect width="1000" height="160" fill="#0A0E14"/>
+  <rect width="1000" height="160" fill="url(#grid)" opacity="0.6" mask="url(#fm)"/>
+</g>
+<rect x="1" y="1" width="998" height="158" rx="18" fill="none" stroke="#1E2733" stroke-width="1.5"/>
+<g mask="url(#fm)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M20 100 L150 100 L158 93 L164 103 L172 60 L181 122 L188 95 L196 100 L420 100 L428 93 L434 103 L442 60 L451 122 L458 95 L466 100 L690 100 L698 93 L704 103 L712 60 L721 122 L728 95 L736 100 L880 100 L888 93 L894 103 L902 60 L911 122 L918 95 L926 100 L980 100" stroke="#1E2733" stroke-width="1.5"/>
+  <path d="M20 100 L150 100 L158 93 L164 103 L172 60 L181 122 L188 95 L196 100 L420 100 L428 93 L434 103 L442 60 L451 122 L458 95 L466 100 L690 100 L698 93 L704 103 L712 60 L721 122 L728 95 L736 100 L880 100 L888 93 L894 103 L902 60 L911 122 L918 95 L926 100 L980 100" stroke="url(#acc)" stroke-width="2.2" filter="url(#g)" stroke-dasharray="180 1820" pathLength="2000">
+    <animate attributeName="stroke-dashoffset" values="180;-1820" dur="4s" repeatCount="indefinite"/>
+  </path>
+</g>
+<text class="mono" x="500.0" y="40" font-size="14.5" fill="#C9D1D9" text-anchor="middle" letter-spacing="1">Secure by design <tspan fill="#2EE6A6">·</tspan> Simple by default <tspan fill="#2EE6A6">·</tspan> Reliable by necessity</text>
+<text class="mono" x="500.0" y="142" font-size="10.5" fill="#4A5566" text-anchor="middle" letter-spacing="3">dap@local:~$ exit <tspan fill="#2EE6A6">·</tspan> EOF<tspan class="cursor" fill="#2EE6A6"> ▌</tspan></text>
+</svg>

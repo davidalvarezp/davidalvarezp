@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="David Álvarez — SysAdmin · Cybersecurity · DevSecOps · SRE">
+<title>David Álvarez — SOC · Cybersecurity · Linux Infrastructure</title>
+<style>
+.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;}
+.sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cursor{animation:blink 1.05s step-end infinite;}
+
+.r1{animation:rise .7s ease-out .15s both}
+.r2{animation:rise .7s ease-out .35s both}
+.r3{animation:rise .7s ease-out .55s both}
+.r4{animation:rise .7s ease-out .75s both}
+.r5{animation:rise .7s ease-out .95s both}
+.rf{animation:fade 1.2s ease-out .3s both}
+</style>
+
+<defs>
+  <clipPath id="card"><rect x="1" y="1" width="998" height="298" rx="18"/></clipPath>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M26 0H0V26" fill="none" stroke="#16202B" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="gridfade" cx="70%" cy="40%" r="75%">
+    <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <mask id="gridmask"><rect width="1000" height="300" fill="url(#gridfade)"/></mask>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2EE6A6"/>
+    <stop offset="1" stop-color="#6C8CFF"/>
+  </linearGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2EE6A6" stop-opacity="0"/>
+    <stop offset="0.85" stop-color="#2EE6A6" stop-opacity="0.07"/>
+    <stop offset="1" stop-color="#2EE6A6" stop-opacity="0.22"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="radarclip"><circle cx="835" cy="142" r="100"/></clipPath>
+</defs>
+
+<g clip-path="url(#card)">
+  <rect width="1000" height="300" fill="#0A0E14"/>
+  <circle cx="820" cy="70" r="150" fill="#2EE6A6" opacity="0.13" filter="url(#blur)">
+    <animate attributeName="cx" values="820;760;820" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="70;110;70" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="180" cy="300" r="170" fill="#6C8CFF" opacity="0.12" filter="url(#blur)">
+    <animate attributeName="cx" values="180;260;180" dur="16s" repeatCount="indefinite"/>
+  </circle>
+  <rect width="1000" height="300" fill="url(#grid)" mask="url(#gridmask)"/>
+  <rect x="0" y="-90" width="1000" height="90" fill="url(#scan)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 390" dur="7s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<rect x="1" y="1" width="998" height="298" rx="18" fill="none" stroke="#1E2733" stroke-width="1.5"/>
+<rect x="56" y="1" width="140" height="2" fill="url(#accent)" opacity="0.9"/>
+
+<g class="mono r1" font-size="14" fill="#8B98A8">
+  <text x="56" y="68"><tspan fill="#2EE6A6">dap@local</tspan><tspan fill="#4A5566">:</tspan><tspan fill="#6C8CFF">~</tspan><tspan fill="#4A5566">$</tspan> ./whoami --profile</text>
+</g>
+<text class="sans r2" x="54" y="132" font-size="56" font-weight="800" fill="#E6EDF3" letter-spacing="-1.5">David Álvarez</text>
+<text class="mono r3" x="57" y="170" font-size="15" font-weight="600" fill="url(#accent)" letter-spacing="2.6">SYSADMIN · CYBERSECURITY · DEVSECOPS · SRE</text>
+<g class="r4">
+  <rect x="56" y="196" width="222" height="32" rx="16" fill="#121A24" stroke="#1E2733"/>
+  
+<circle cx="76" cy="212" r="4" fill="#2EE6A6" opacity="0.35">
+  <animate attributeName="r" values="4;12;12" keyTimes="0;0.7;1" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.45;0;0" keyTimes="0;0.7;1" dur="2s" repeatCount="indefinite"/>
+</circle>
+<circle cx="76" cy="212" r="4" fill="#2EE6A6"/>
+  <text class="mono" x="92" y="217" font-size="13" fill="#C9D1D9">Cybersecurity Specialist</text>
+</g>
+<g class="mono r5" font-size="13" fill="#8B98A8">
+  <text x="57" y="262">secure by design <tspan fill="#4A5566">·</tspan> simple by default <tspan fill="#4A5566">·</tspan> reliable by necessity<tspan class="cursor" fill="#2EE6A6"> ▌</tspan></text>
+</g>
+<g class="rf">
+<circle cx="835" cy="142" r="100.0" fill="none" stroke="#1E2733" stroke-width="1.2" opacity="1"/>
+<circle cx="835" cy="142" r="72.0" fill="none" stroke="#1E2733" stroke-width="1.2" opacity="0.9"/>
+<circle cx="835" cy="142" r="44.0" fill="none" stroke="#1E2733" stroke-width="1.2" opacity="0.8"/>
+<circle cx="835" cy="142" r="16.0" fill="none" stroke="#1E2733" stroke-width="1.2" opacity="0.7"/>
+<circle cx="835" cy="142" r="100" fill="#2EE6A6" fill-opacity="0.025"/>
+<path d="M735 142H935M835 42V242" stroke="#1E2733" stroke-width="1"/>
+<line x1="939.0" y1="142.0" x2="946.0" y2="142.0" stroke="#4A5566" stroke-width="1"/>
+<line x1="937.4" y1="160.1" x2="940.9" y2="160.7" stroke="#4A5566" stroke-width="1"/>
+<line x1="932.7" y1="177.6" x2="936.0" y2="178.8" stroke="#4A5566" stroke-width="1"/>
+<line x1="925.1" y1="194.0" x2="931.1" y2="197.5" stroke="#4A5566" stroke-width="1"/>
+<line x1="914.7" y1="208.8" x2="917.3" y2="211.1" stroke="#4A5566" stroke-width="1"/>
+<line x1="901.8" y1="221.7" x2="904.1" y2="224.3" stroke="#4A5566" stroke-width="1"/>
+<line x1="887.0" y1="232.1" x2="890.5" y2="238.1" stroke="#4A5566" stroke-width="1"/>
+<line x1="870.6" y1="239.7" x2="871.8" y2="243.0" stroke="#4A5566" stroke-width="1"/>
+<line x1="853.1" y1="244.4" x2="853.7" y2="247.9" stroke="#4A5566" stroke-width="1"/>
+<line x1="835.0" y1="246.0" x2="835.0" y2="253.0" stroke="#4A5566" stroke-width="1"/>
+<line x1="816.9" y1="244.4" x2="816.3" y2="247.9" stroke="#4A5566" stroke-width="1"/>
+<line x1="799.4" y1="239.7" x2="798.2" y2="243.0" stroke="#4A5566" stroke-width="1"/>
+<line x1="783.0" y1="232.1" x2="779.5" y2="238.1" stroke="#4A5566" stroke-width="1"/>
+<line x1="768.2" y1="221.7" x2="765.9" y2="224.3" stroke="#4A5566" stroke-width="1"/>
+<line x1="755.3" y1="208.8" x2="752.7" y2="211.1" stroke="#4A5566" stroke-width="1"/>
+<line x1="744.9" y1="194.0" x2="738.9" y2="197.5" stroke="#4A5566" stroke-width="1"/>
+<line x1="737.3" y1="177.6" x2="734.0" y2="178.8" stroke="#4A5566" stroke-width="1"/>
+<line x1="732.6" y1="160.1" x2="729.1" y2="160.7" stroke="#4A5566" stroke-width="1"/>
+<line x1="731.0" y1="142.0" x2="724.0" y2="142.0" stroke="#4A5566" stroke-width="1"/>
+<line x1="732.6" y1="123.9" x2="729.1" y2="123.3" stroke="#4A5566" stroke-width="1"/>
+<line x1="737.3" y1="106.4" x2="734.0" y2="105.2" stroke="#4A5566" stroke-width="1"/>
+<line x1="744.9" y1="90.0" x2="738.9" y2="86.5" stroke="#4A5566" stroke-width="1"/>
+<line x1="755.3" y1="75.2" x2="752.7" y2="72.9" stroke="#4A5566" stroke-width="1"/>
+<line x1="768.2" y1="62.3" x2="765.9" y2="59.7" stroke="#4A5566" stroke-width="1"/>
+<line x1="783.0" y1="51.9" x2="779.5" y2="45.9" stroke="#4A5566" stroke-width="1"/>
+<line x1="799.4" y1="44.3" x2="798.2" y2="41.0" stroke="#4A5566" stroke-width="1"/>
+<line x1="816.9" y1="39.6" x2="816.3" y2="36.1" stroke="#4A5566" stroke-width="1"/>
+<line x1="835.0" y1="38.0" x2="835.0" y2="31.0" stroke="#4A5566" stroke-width="1"/>
+<line x1="853.1" y1="39.6" x2="853.7" y2="36.1" stroke="#4A5566" stroke-width="1"/>
+<line x1="870.6" y1="44.3" x2="871.8" y2="41.0" stroke="#4A5566" stroke-width="1"/>
+<line x1="887.0" y1="51.9" x2="890.5" y2="45.9" stroke="#4A5566" stroke-width="1"/>
+<line x1="901.8" y1="62.3" x2="904.1" y2="59.7" stroke="#4A5566" stroke-width="1"/>
+<line x1="914.7" y1="75.2" x2="917.3" y2="72.9" stroke="#4A5566" stroke-width="1"/>
+<line x1="925.1" y1="90.0" x2="931.1" y2="86.5" stroke="#4A5566" stroke-width="1"/>
+<line x1="932.7" y1="106.4" x2="936.0" y2="105.2" stroke="#4A5566" stroke-width="1"/>
+<line x1="937.4" y1="123.9" x2="940.9" y2="123.3" stroke="#4A5566" stroke-width="1"/>
+<g clip-path="url(#radarclip)"><g>
+<path d="M835 142L934.76 135.02A100 100 0 0 1 935.00 142.00Z" fill="#2EE6A6" fill-opacity="0.320"/>
+<path d="M835 142L934.03 128.08A100 100 0 0 1 934.76 135.02Z" fill="#2EE6A6" fill-opacity="0.284"/>
+<path d="M835 142L932.81 121.21A100 100 0 0 1 934.03 128.08Z" fill="#2EE6A6" fill-opacity="0.250"/>
+<path d="M835 142L931.13 114.44A100 100 0 0 1 932.81 121.21Z" fill="#2EE6A6" fill-opacity="0.218"/>
+<path d="M835 142L928.97 107.80A100 100 0 0 1 931.13 114.44Z" fill="#2EE6A6" fill-opacity="0.187"/>
+<path d="M835 142L926.35 101.33A100 100 0 0 1 928.97 107.80Z" fill="#2EE6A6" fill-opacity="0.158"/>
+<path d="M835 142L923.29 95.05A100 100 0 0 1 926.35 101.33Z" fill="#2EE6A6" fill-opacity="0.131"/>
+<path d="M835 142L919.80 89.01A100 100 0 0 1 923.29 95.05Z" fill="#2EE6A6" fill-opacity="0.106"/>
+<path d="M835 142L915.90 83.22A100 100 0 0 1 919.80 89.01Z" fill="#2EE6A6" fill-opacity="0.082"/>
+<path d="M835 142L911.60 77.72A100 100 0 0 1 915.90 83.22Z" fill="#2EE6A6" fill-opacity="0.062"/>
+<path d="M835 142L906.93 72.53A100 100 0 0 1 911.60 77.72Z" fill="#2EE6A6" fill-opacity="0.043"/>
+<path d="M835 142L901.91 67.69A100 100 0 0 1 906.93 72.53Z" fill="#2EE6A6" fill-opacity="0.027"/>
+<path d="M835 142L896.57 63.20A100 100 0 0 1 901.91 67.69Z" fill="#2EE6A6" fill-opacity="0.014"/>
+<path d="M835 142L890.92 59.10A100 100 0 0 1 896.57 63.20Z" fill="#2EE6A6" fill-opacity="0.005"/>
+<line x1="835" y1="142" x2="935" y2="142" stroke="#2EE6A6" stroke-width="1.6" filter="url(#glow)"/>
+<animateTransform attributeName="transform" type="rotate" from="0 835 142" to="360 835 142" dur="4.0s" repeatCount="indefinite"/>
+</g></g>
+<g opacity="0">
+  <circle cx="885.8" cy="177.6" r="3.2" fill="#2EE6A6" filter="url(#glow)"/>
+  <circle cx="885.8" cy="177.6" r="8" fill="none" stroke="#2EE6A6" stroke-width="1" opacity="0.6"/>
+  <text class="mono" x="896.8" y="181.6" font-size="9.5" fill="#2EE6A6">ssh/22</text>
+  <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.097;0.102;0.547;1" dur="4.0s" repeatCount="indefinite"/>
+</g>
+<g opacity="0">
+  <circle cx="807.0" cy="219.1" r="3.2" fill="#FF6B8B" filter="url(#glow)"/>
+  <circle cx="807.0" cy="219.1" r="8" fill="none" stroke="#FF6B8B" stroke-width="1" opacity="0.6"/>
+  <text class="mono" x="818.0" y="223.1" font-size="9.5" fill="#FF6B8B">CVE</text>
+  <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.306;0.311;0.756;1" dur="4.0s" repeatCount="indefinite"/>
+</g>
+<g opacity="0">
+  <circle cx="797.4" cy="155.7" r="3.2" fill="#FFB86B" filter="url(#glow)"/>
+  <circle cx="797.4" cy="155.7" r="8" fill="none" stroke="#FFB86B" stroke-width="1" opacity="0.6"/>
+  <text class="mono" x="808.4" y="159.7" font-size="9.5" fill="#FFB86B">dns</text>
+  <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.444;0.449;0.894;1" dur="4.0s" repeatCount="indefinite"/>
+</g>
+<g opacity="0">
+  <circle cx="771.6" cy="112.4" r="3.2" fill="#2EE6A6" filter="url(#glow)"/>
+  <circle cx="771.6" cy="112.4" r="8" fill="none" stroke="#2EE6A6" stroke-width="1" opacity="0.6"/>
+  <text class="mono" x="782.6" y="116.4" font-size="9.5" fill="#2EE6A6">443/tcp</text>
+  <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.569;0.574;1.000" dur="4.0s" repeatCount="indefinite"/>
+</g>
+<g opacity="0">
+  <circle cx="862.5" cy="94.4" r="3.2" fill="#6C8CFF" filter="url(#glow)"/>
+  <circle cx="862.5" cy="94.4" r="8" fill="none" stroke="#6C8CFF" stroke-width="1" opacity="0.6"/>
+  <text class="mono" x="873.5" y="98.4" font-size="9.5" fill="#6C8CFF">vpn</text>
+  <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.833;0.838;1.000" dur="4.0s" repeatCount="indefinite"/>
+</g>
+<circle cx="835" cy="142" r="3" fill="#2EE6A6"/>
+<text class="mono" x="835" y="278" font-size="10" fill="#4A5566" text-anchor="middle" letter-spacing="2">THREAT MONITOR // LIVE</text>
+</g>
+</svg>

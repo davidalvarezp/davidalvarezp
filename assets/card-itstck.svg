@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-label="ITSTCK — itstck.com">
+<title>ITSTCK — itstck.com</title>
+<style>
+.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;}
+.sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cursor{animation:blink 1.05s step-end infinite;}
+
+.t1{animation:rise .6s ease-out .1s both}
+.t2{animation:rise .6s ease-out .25s both}
+.t3{animation:rise .6s ease-out .4s both}
+.t4{animation:rise .6s ease-out .55s both}
+</style>
+
+<defs>
+  <clipPath id="cc"><rect x="1" y="1" width="478" height="248" rx="14"/></clipPath>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6C8CFF" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#6C8CFF" stop-opacity="1"/>
+    <stop offset="1" stop-color="#6C8CFF" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="100%" cy="0%" r="80%">
+    <stop offset="0" stop-color="#6C8CFF" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#6C8CFF" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<g clip-path="url(#cc)">
+  <rect width="480" height="250" fill="#0F151D"/>
+  <rect width="480" height="250" fill="url(#glow)"/>
+  <rect y="0" width="480" height="2.5" fill="#6C8CFF" opacity="0.25"/>
+  <rect x="-200" y="0" width="200" height="2.5" fill="url(#bar)">
+    <animate attributeName="x" values="-200;480" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<rect x="1" y="1" width="478" height="248" rx="14" fill="none" stroke="#1E2733" stroke-width="1.5"/>
+<g class="t1">
+  <rect x="24" y="24" width="42" height="42" rx="11" fill="#6C8CFF" fill-opacity="0.1" stroke="#6C8CFF" stroke-opacity="0.45"/>
+  <g transform="translate(33 33)" fill="none" stroke="#6C8CFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M7.5 8.5h9M7.5 12h9M7.5 15.5h5.5"/></g>
+  <text class="sans" x="80" y="45" font-size="21" font-weight="800" fill="#E6EDF3" letter-spacing="-0.3">ITSTCK</text>
+  <text class="mono" x="80" y="63" font-size="11" fill="#8B98A8">itstck.com</text>
+</g>
+<g class="t2">
+  <rect x="388.0" y="30" width="68.0" height="24" rx="12" fill="#6C8CFF" fill-opacity="0.08" stroke="#6C8CFF" stroke-opacity="0.35"/>
+  
+<circle cx="402.0" cy="42" r="3" fill="#6C8CFF" opacity="0.35">
+  <animate attributeName="r" values="3;9;9" keyTimes="0;0.7;1" dur="1.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.45;0;0" keyTimes="0;0.7;1" dur="1.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="402.0" cy="42" r="3" fill="#6C8CFF"/>
+  <text class="mono" x="412.0" y="45.5" font-size="10" font-weight="700" fill="#6C8CFF" letter-spacing="0.6">LIVE</text>
+</g>
+<g class="sans t3" font-size="13.5" fill="#C9D1D9">
+  <text x="24" y="102">A 100% automated tech publication on security, Linux,</text>
+  <text x="24" y="124">DevOps and AI. An n8n pipeline with a custom LLM finds,</text>
+  <text x="24" y="146">scores, writes, QA-checks and publishes 2–6 articles</text>
+  <text x="24" y="168">a day. Ghost 6 self-hosted on a Proxmox homelab.</text>
+</g>
+<g class="mono t4" font-size="11">
+  <rect x="24.0" y="200" width="37.8" height="24" rx="6" fill="#121A24" stroke="#1E2733"/>
+  <text x="33.0" y="216" fill="#8B98A8">n8n</text>
+  <rect x="68.8" y="200" width="64.2" height="24" rx="6" fill="#121A24" stroke="#1E2733"/>
+  <text x="77.8" y="216" fill="#8B98A8">Ghost 6</text>
+  <rect x="140.0" y="200" width="37.8" height="24" rx="6" fill="#121A24" stroke="#1E2733"/>
+  <text x="149.0" y="216" fill="#8B98A8">LLM</text>
+  <rect x="184.8" y="200" width="64.2" height="24" rx="6" fill="#121A24" stroke="#1E2733"/>
+  <text x="193.8" y="216" fill="#8B98A8">Proxmox</text>
+  <rect x="256.0" y="200" width="103.8" height="24" rx="6" fill="#121A24" stroke="#1E2733"/>
+  <text x="265.0" y="216" fill="#8B98A8">AWS Lightsail</text>
+</g>
+</svg>

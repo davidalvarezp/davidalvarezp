@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-label="Homelab network topology: ISP bridge, ER605 router, GS308E switch, VLAN 10/20/40, OPNsense DMZ over WireGuard to AWS Lightsail">
+<title>Homelab network topology: ISP bridge, ER605 router, GS308E switch, VLAN 10/20/40, OPNsense DMZ over WireGuard to AWS Lightsail</title>
+<style>
+.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;}
+.sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cursor{animation:blink 1.05s step-end infinite;}
+
+.nd{animation:rise .6s ease-out both}
+.ln{animation:fade 1s ease-out .6s both}
+</style>
+
+<defs>
+  <clipPath id="hc"><rect x="1" y="1" width="998" height="428" rx="18"/></clipPath>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#16202B"/></pattern>
+  <filter id="pg" x="-200%" y="-200%" width="500%" height="500%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<g clip-path="url(#hc)">
+  <rect width="1000" height="430" fill="#0A0E14"/>
+  <rect width="1000" height="430" fill="url(#dots)"/>
+</g>
+<rect x="1" y="1" width="998" height="428" rx="18" fill="none" stroke="#1E2733" stroke-width="1.5"/>
+<text class="mono" x="32" y="38" font-size="11" fill="#4A5566" letter-spacing="2">HOMELAB // TOPOLOGY</text>
+<text class="mono" x="968" y="38" font-size="11" fill="#4A5566" letter-spacing="2" text-anchor="end">PROXMOX VE · LXC · VMs · K8s</text>
+<g class="ln" fill="none" stroke-width="1.5">
+<path id="v0" d="M132.0 112 V146" stroke="#1E2733"/>
+<path id="v1" d="M132.0 196 V230" stroke="#1E2733"/>
+<path id="v2" d="M132.0 280 V314" stroke="#1E2733"/>
+<path id="l0" d="M232 339.0 C272 339.0 260 165.0 300 165.0" stroke="#2EE6A6" stroke-opacity="0.4"/>
+<path id="l1" d="M232 339.0 C272 339.0 260 249.0 300 249.0" stroke="#6C8CFF" stroke-opacity="0.4"/>
+<path id="l2" d="M232 339.0 C272 339.0 260 333.0 300 333.0" stroke="#FF6B8B" stroke-opacity="0.4"/>
+<path id="ie" d="M232 87.0 H740" stroke="#1E2733" stroke-dasharray="2 5"/>
+<path id="wg" d="M940 87.0 H978 V333.0 H940" stroke="#FF6B8B" stroke-opacity="0.55" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1s" repeatCount="indefinite"/></path>
+</g>
+<text class="mono ln" x="486.0" y="79.0" font-size="10" fill="#4A5566" text-anchor="middle">public traffic → edge · TLS (Let's Encrypt) · homelab IP never exposed</text>
+<text class="mono ln" x="970" y="280.5" font-size="10" fill="#FF6B8B" text-anchor="middle" transform="rotate(90 970 280.5)">WireGuard</text>
+<g class="nd" style="animation-delay:0.10s">
+  <rect x="32" y="62" width="200" height="50" rx="10" fill="#0F151D" stroke="#8B98A8" stroke-opacity="0.55"/>
+  <rect x="32" y="72" width="3" height="30" rx="1.5" fill="#8B98A8"/>
+  <text class="mono" x="48" y="84" font-size="12.5" font-weight="700" fill="#E6EDF3">INTERNET</text>
+  <text class="mono" x="48" y="101" font-size="10.5" fill="#8B98A8">WAN uplink</text>
+</g>
+<g class="nd" style="animation-delay:0.22s">
+  <rect x="32" y="146" width="200" height="50" rx="10" fill="#0F151D" stroke="#8B98A8" stroke-opacity="0.55"/>
+  <rect x="32" y="156" width="3" height="30" rx="1.5" fill="#8B98A8"/>
+  <text class="mono" x="48" y="168" font-size="12.5" font-weight="700" fill="#E6EDF3">rt-01</text>
+  <text class="mono" x="48" y="185" font-size="10.5" fill="#8B98A8">ISP router · bridge</text>
+</g>
+<g class="nd" style="animation-delay:0.34s">
+  <rect x="32" y="230" width="200" height="50" rx="10" fill="#0F151D" stroke="#6C8CFF" stroke-opacity="0.55"/>
+  <rect x="32" y="240" width="3" height="30" rx="1.5" fill="#6C8CFF"/>
+  <text class="mono" x="48" y="252" font-size="12.5" font-weight="700" fill="#E6EDF3">rt-02</text>
+  <text class="mono" x="48" y="269" font-size="10.5" fill="#8B98A8">DNAT · VLANs</text>
+</g>
+<g class="nd" style="animation-delay:0.46s">
+  <rect x="32" y="314" width="200" height="50" rx="10" fill="#0F151D" stroke="#6C8CFF" stroke-opacity="0.55"/>
+  <rect x="32" y="324" width="3" height="30" rx="1.5" fill="#6C8CFF"/>
+  <text class="mono" x="48" y="336" font-size="12.5" font-weight="700" fill="#E6EDF3">sw-01</text>
+  <text class="mono" x="48" y="353" font-size="10.5" fill="#8B98A8">Netgear</text>
+</g>
+<g class="nd" style="animation-delay:0.20s">
+  <rect x="740" y="62" width="200" height="50" rx="10" fill="#0F151D" stroke="#FFB86B" stroke-opacity="0.55"/>
+  <rect x="740" y="72" width="3" height="30" rx="1.5" fill="#FFB86B"/>
+  <text class="mono" x="756" y="84" font-size="12.5" font-weight="700" fill="#E6EDF3">AWS Lightsail</text>
+  <text class="mono" x="756" y="101" font-size="10.5" fill="#8B98A8">edge · public IP · Caddy</text>
+</g>
+<g class="nd" style="animation-delay:0.50s">
+  <rect x="300" y="134" width="640" height="62" rx="12" fill="#2EE6A6" fill-opacity="0.04" stroke="#2EE6A6" stroke-opacity="0.35"/>
+  <text class="mono" x="318" y="161" font-size="13" font-weight="700" fill="#2EE6A6">VLAN 10</text>
+  <text class="mono" x="318" y="179" font-size="10" fill="#8B98A8">10.0.10.0/24 · physical</text>
+  <rect x="490.0" y="152" width="95.2" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="499.0" y="169" font-size="11" fill="#C9D1D9">rp-01 · Pi 5</text>
+  <rect x="591.2" y="152" width="101.8" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="600.2" y="169" font-size="11" fill="#C9D1D9">sv-01 · M920x</text>
+  <rect x="699.0" y="152" width="101.8" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="708.0" y="169" font-size="11" fill="#C9D1D9">sv-02 · M920x</text>
+  <rect x="806.8" y="152" width="115.0" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="815.8" y="169" font-size="11" fill="#C9D1D9">sv-03 · Ryzen 5</text>
+</g>
+<g class="nd" style="animation-delay:0.65s">
+  <rect x="300" y="218" width="640" height="62" rx="12" fill="#6C8CFF" fill-opacity="0.04" stroke="#6C8CFF" stroke-opacity="0.35"/>
+  <text class="mono" x="318" y="245" font-size="13" font-weight="700" fill="#6C8CFF">VLAN 20</text>
+  <text class="mono" x="318" y="263" font-size="10" fill="#8B98A8">10.0.20.0/24 · services</text>
+  <rect x="490.0" y="236" width="62.2" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="499.0" y="253" font-size="11" fill="#C9D1D9">Pi-hole</text>
+  <rect x="558.2" y="236" width="62.2" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="567.2" y="253" font-size="11" fill="#C9D1D9">Grafana</text>
+  <rect x="626.4" y="236" width="75.4" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="635.4" y="253" font-size="11" fill="#C9D1D9">Nextcloud</text>
+  <rect x="707.8" y="236" width="55.6" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="716.8" y="253" font-size="11" fill="#C9D1D9">Homarr</text>
+  <rect x="769.4" y="236" width="35.8" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="778.4" y="253" font-size="11" fill="#C9D1D9">NFS</text>
+</g>
+<g class="nd" style="animation-delay:0.80s">
+  <rect x="300" y="302" width="640" height="62" rx="12" fill="#FF6B8B" fill-opacity="0.04" stroke="#FF6B8B" stroke-opacity="0.35"/>
+  <text class="mono" x="318" y="329" font-size="13" font-weight="700" fill="#FF6B8B">VLAN 40</text>
+  <text class="mono" x="318" y="347" font-size="10" fill="#8B98A8">10.0.40.0/24 · DMZ</text>
+  <rect x="490.0" y="320" width="68.8" height="26" rx="7" fill="#121A24" stroke="#FF6B8B" stroke-opacity="0.8"/>
+  <text class="mono" x="499.0" y="337" font-size="11" fill="#E6EDF3">fr0ntier</text>
+  <rect x="564.8" y="320" width="62.2" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="573.8" y="337" font-size="11" fill="#C9D1D9">Traefik</text>
+  <rect x="633.0" y="320" width="35.8" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="642.0" y="337" font-size="11" fill="#C9D1D9">n8n</text>
+  <rect x="674.8" y="320" width="62.2" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="683.8" y="337" font-size="11" fill="#C9D1D9">Ghost 6</text>
+  <rect x="743.0" y="320" width="75.4" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="752.0" y="337" font-size="11" fill="#C9D1D9">WordPress</text>
+  <rect x="824.4" y="320" width="62.2" height="26" rx="7" fill="#121A24" stroke="#1E2733" stroke-opacity="1"/>
+  <text class="mono" x="833.4" y="337" font-size="11" fill="#C9D1D9">OpenLLM</text>
+</g>
+<circle r="2.6" fill="#2EE6A6" filter="url(#pg)" opacity="0">
+  <animateMotion dur="1.6s" begin="1.2s" repeatCount="indefinite" rotate="auto"><mpath href="#v0"/></animateMotion>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="1.2s" repeatCount="indefinite"/>
+</circle>
+<circle r="2.6" fill="#2EE6A6" filter="url(#pg)" opacity="0">
+  <animateMotion dur="1.6s" begin="1.7s" repeatCount="indefinite" rotate="auto"><mpath href="#v1"/></animateMotion>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="1.7s" repeatCount="indefinite"/>
+</circle>
+<circle r="2.6" fill="#2EE6A6" filter="url(#pg)" opacity="0">
+  <animateMotion dur="1.6s" begin="2.2s" repeatCount="indefinite" rotate="auto"><mpath href="#v2"/></animateMotion>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="1.6s" begin="2.2s" repeatCount="indefinite"/>
+</circle>
+<circle r="3" fill="#2EE6A6" filter="url(#pg)" opacity="0">
+  <animateMotion dur="2.2s" begin="1.5s" repeatCount="indefinite" rotate="auto"><mpath href="#l0"/></animateMotion>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.2s" begin="1.5s" repeatCount="indefinite"/>
+</circle>
+<circle r="3" fill="#6C8CFF" filter="url(#pg)" opacity="0">
+  <animateMotion dur="2.2s" begin="2.1s" repeatCount="indefinite" rotate="auto"><mpath href="#l1"/></animateMotion>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.2s" begin="2.1s" repeatCount="indefinite"/>
+</circle>
+<circle r="3" fill="#FF6B8B" filter="url(#pg)" opacity="0">
+  <animateMotion dur="2.2s" begin="2.7s" repeatCount="indefinite" rotate="auto"><mpath href="#l2"/></animateMotion>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.2s" begin="2.7s" repeatCount="indefinite"/>
+</circle>
+<circle r="2.6" fill="#FFB86B" filter="url(#pg)" opacity="0">
+  <animateMotion dur="3.2s" begin="1.0s" repeatCount="indefinite" rotate="auto"><mpath href="#ie"/></animateMotion>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.2s" begin="1.0s" repeatCount="indefinite"/>
+</circle>
+<circle r="3" fill="#FF6B8B" filter="url(#pg)" opacity="0">
+  <animateMotion dur="2.8s" begin="1.3s" repeatCount="indefinite" rotate="auto"><mpath href="#wg"/></animateMotion>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.8s" begin="1.3s" repeatCount="indefinite"/>
+</circle>
+<circle r="3" fill="#FF6B8B" filter="url(#pg)" opacity="0">
+  <animateMotion dur="2.8s" begin="2.7s" repeatCount="indefinite" rotate="auto"><mpath href="#wg"/></animateMotion>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="2.8s" begin="2.7s" repeatCount="indefinite"/>
+</circle>
+<g class="mono ln" font-size="10.5" fill="#8B98A8">
+  <text x="300" y="404"><tspan fill="#2EE6A6">●</tspan> 3× Proxmox nodes + Raspberry Pi 5   <tspan fill="#6C8CFF">●</tspan> segmented VLANs   <tspan fill="#FF6B8B">●</tspan> isolated DMZ   <tspan fill="#FFB86B">●</tspan> cloud edge</text>
+</g>
+<text class="mono ln" x="32" y="404" font-size="10.5" fill="#4A5566">running since 2020</text>
+</svg>

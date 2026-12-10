@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-label="Websec-Audit — github.com/davidalvarezp/websec-audit">
+<title>Websec-Audit — github.com/davidalvarezp/websec-audit</title>
+<style>
+.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;}
+.sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif;}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cursor{animation:blink 1.05s step-end infinite;}
+
+.t1{animation:rise .6s ease-out .1s both}
+.t2{animation:rise .6s ease-out .25s both}
+.t3{animation:rise .6s ease-out .4s both}
+.t4{animation:rise .6s ease-out .55s both}
+</style>
+
+<defs>
+  <clipPath id="cc"><rect x="1" y="1" width="478" height="248" rx="14"/></clipPath>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FF6B8B" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#FF6B8B" stop-opacity="1"/>
+    <stop offset="1" stop-color="#FF6B8B" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="100%" cy="0%" r="80%">
+    <stop offset="0" stop-color="#FF6B8B" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#FF6B8B" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<g clip-path="url(#cc)">
+  <rect width="480" height="250" fill="#0F151D"/>
+  <rect width="480" height="250" fill="url(#glow)"/>
+  <rect y="0" width="480" height="2.5" fill="#FF6B8B" opacity="0.25"/>
+  <rect x="-200" y="0" width="200" height="2.5" fill="url(#bar)">
+    <animate attributeName="x" values="-200;480" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<rect x="1" y="1" width="478" height="248" rx="14" fill="none" stroke="#1E2733" stroke-width="1.5"/>
+<g class="t1">
+  <rect x="24" y="24" width="42" height="42" rx="11" fill="#FF6B8B" fill-opacity="0.1" stroke="#FF6B8B" stroke-opacity="0.45"/>
+  <g transform="translate(33 33)" fill="none" stroke="#FF6B8B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 7.5v2M11 12.5v2M7.5 11h2M12.5 11h2"/></g>
+  <text class="sans" x="80" y="45" font-size="21" font-weight="800" fill="#E6EDF3" letter-spacing="-0.3">Websec-Audit</text>
+  <text class="mono" x="80" y="63" font-size="11" fill="#8B98A8">github.com/davidalvarezp/websec-audit</text>
+</g>
+<g class="t2">
+  <rect x="339.0" y="30" width="117.0" height="24" rx="12" fill="#FF6B8B" fill-opacity="0.08" stroke="#FF6B8B" stroke-opacity="0.35"/>
+  
+<circle cx="353.0" cy="42" r="3" fill="#FF6B8B" opacity="0.35">
+  <animate attributeName="r" values="3;9;9" keyTimes="0;0.7;1" dur="1.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.45;0;0" keyTimes="0;0.7;1" dur="1.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="353.0" cy="42" r="3" fill="#FF6B8B"/>
+  <text class="mono" x="363.0" y="45.5" font-size="10" font-weight="700" fill="#FF6B8B" letter-spacing="0.6">OPEN SOURCE</text>
+</g>
+<g class="sans t3" font-size="13.5" fill="#C9D1D9">
+  <text x="24" y="102">Modular web security auditing framework for Debian</text>
+  <text x="24" y="124">and Ubuntu. 15+ modules: recon, SQLi, XSS, SSRF, CORS,</text>
+  <text x="24" y="146">CMS checks, SSL/TLS, exposed ports and subdomain</text>
+  <text x="24" y="168">takeover — with reports in HTML, JSON and TXT.</text>
+</g>
+<g class="mono t4" font-size="11">
+  <rect x="24.0" y="200" width="44.4" height="24" rx="6" fill="#121A24" stroke="#1E2733"/>
+  <text x="33.0" y="216" fill="#8B98A8">Bash</text>
+  <rect x="75.4" y="200" width="84.0" height="24" rx="6" fill="#121A24" stroke="#1E2733"/>
+  <text x="84.4" y="216" fill="#8B98A8">Pentesting</text>
+  <rect x="166.4" y="200" width="51.0" height="24" rx="6" fill="#121A24" stroke="#1E2733"/>
+  <text x="175.4" y="216" fill="#8B98A8">Recon</text>
+  <rect x="224.4" y="200" width="77.4" height="24" rx="6" fill="#121A24" stroke="#1E2733"/>
+  <text x="233.4" y="216" fill="#8B98A8">Reporting</text>
+</g>
+</svg>

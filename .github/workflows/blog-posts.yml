@@ -1,0 +1,27 @@
+name: Latest ITSTCK articles
+
+on:
+  schedule:
+    - cron: "43 7,19 * * *" # twice a day (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pull latest posts into README
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://itstck.com/rss/"
+          max_post_count: 5
+          template: "- [$title]($url) <sub>· $date</sub>$newline"
+          date_format: "mmm d, yyyy"
+          commit_message: "chore(readme): refresh latest ITSTCK articles"
+          committer_username: "dap-bot"
+          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
