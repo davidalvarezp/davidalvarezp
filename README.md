@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Architecting Disaggregated LLM Inference Engines](https://itstck.com/architecting-disaggregated-llm-inference-engines/) <sub>· Dec 11, 2026</sub>
-- [Automating AWS SRA Compliance with Security Architect Agent](https://itstck.com/automating-aws-sra-compliance-security-architect-agent/) <sub>· Dec 10, 2026</sub>
-- [Cisco Secure Email Gateway CVE-2026-131530 Exploited](https://itstck.com/cisco-secure-email-gateway-cve-2026-131530-exploited/) <sub>· Dec 10, 2026</sub>
-- [Securing Healthcare Infrastructure Against Agentic AI Threats](https://itstck.com/securing-healthcare-against-agentic-ai-threats/) <sub>· Dec 10, 2026</sub>
-- [Analysing Recent Cross-Distribution Linux Security Patches](https://itstck.com/analysing-cross-distribution-linux-security-patches/) <sub>· Dec 9, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Scaling Vulnerability Research with AI Augmentation](https://itstck.com/scaling-vulnerability-research-with-ai/) <sub>· Dec 12, 2026</sub>
+- [Linux Kernel Architecture Shift: The Rust Binder Transition](https://itstck.com/linux-kernel-rust-binder-transition/) <sub>· Dec 12, 2026</sub>
+- [Analysing AWS Elastic Load Balancing for Envoy](https://itstck.com/aws-elastic-load-balancing-envoy-analysis/) <sub>· Dec 12, 2026</sub>
+- [CVE-2026-140097: Mitigating Exploitation in Vite Tools](https://itstck.com/cve-2026-140097-vite-exploitation-mitigation/) <sub>· Dec 12, 2026</sub>
+- [Architecting Disaggregated LLM Inference Engines](https://itstck.com/architecting-disaggregated-llm-inference-engines/) <sub>· Dec 11, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
