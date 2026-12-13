@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Scaling Vulnerability Research with AI Augmentation](https://itstck.com/scaling-vulnerability-research-with-ai/) <sub>· Dec 12, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Critical Authentication Flaws Found in MediaTek Wi-Fi Driver](https://itstck.com/mediatek-mt-wifi-driver-vulnerabilities/) <sub>· Dec 13, 2026</sub>
+- [Cloudflare Clef 2 Decision Model: Architectures and Trade-offs](https://itstck.com/cloudflare-clef-2-decision-model-architecture/) <sub>· Dec 13, 2026</sub>
+- [Scaling Vulnerability Research with AI Augmentation](https://itstck.com/scaling-vulnerability-research-with-ai/) <sub>· Dec 12, 2026</sub>
 - [Linux Kernel Architecture Shift: The Rust Binder Transition](https://itstck.com/linux-kernel-rust-binder-transition/) <sub>· Dec 12, 2026</sub>
 - [Analysing AWS Elastic Load Balancing for Envoy](https://itstck.com/aws-elastic-load-balancing-envoy-analysis/) <sub>· Dec 12, 2026</sub>
-- [CVE-2026-140097: Mitigating Exploitation in Vite Tools](https://itstck.com/cve-2026-140097-vite-exploitation-mitigation/) <sub>· Dec 12, 2026</sub>
-- [Architecting Disaggregated LLM Inference Engines](https://itstck.com/architecting-disaggregated-llm-inference-engines/) <sub>· Dec 11, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
