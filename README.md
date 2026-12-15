@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Critical Authentication Flaws Found in MediaTek Wi-Fi Driver](https://itstck.com/mediatek-mt-wifi-driver-vulnerabilities/) <sub>· Dec 13, 2026</sub>
-- [Cloudflare Clef 2 Decision Model: Architectures and Trade-offs](https://itstck.com/cloudflare-clef-2-decision-model-architecture/) <sub>· Dec 13, 2026</sub>
-- [Scaling Vulnerability Research with AI Augmentation](https://itstck.com/scaling-vulnerability-research-with-ai/) <sub>· Dec 12, 2026</sub>
-- [Linux Kernel Architecture Shift: The Rust Binder Transition](https://itstck.com/linux-kernel-rust-binder-transition/) <sub>· Dec 12, 2026</sub>
-- [Analysing AWS Elastic Load Balancing for Envoy](https://itstck.com/aws-elastic-load-balancing-envoy-analysis/) <sub>· Dec 12, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Using Game Decoys to Distract and Delay AI Agents](https://itstck.com/distracting-offensive-ai-agents-game-decoys/) <sub>· Dec 15, 2026</sub>
+- [Snapdragon X2 Elite: The New Standard for Linux ARM Laptops](https://itstck.com/snapdragon-x2-elite-linux-performance/) <sub>· Dec 15, 2026</sub>
+- [Weight-Space Editing: When Refusal Isn&#39;t Enough](https://itstck.com/weight-space-editing-ai-refusal-removal/) <sub>· Dec 14, 2026</sub>
+- [Tracing the Supply Chain of Predator Spyware Zero-Days](https://itstck.com/tracing-predator-spyware-zero-day-supply-chain/) <sub>· Dec 14, 2026</sub>
+- [Analysing the Systemic Fragility of Hyperscale Clouds](https://itstck.com/analysing-systemic-fragility-hyperscale-clouds/) <sub>· Dec 14, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
