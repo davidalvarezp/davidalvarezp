@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Using Game Decoys to Distract and Delay AI Agents](https://itstck.com/distracting-offensive-ai-agents-game-decoys/) <sub>· Dec 15, 2026</sub>
-- [Snapdragon X2 Elite: The New Standard for Linux ARM Laptops](https://itstck.com/snapdragon-x2-elite-linux-performance/) <sub>· Dec 15, 2026</sub>
-- [Weight-Space Editing: When Refusal Isn&#39;t Enough](https://itstck.com/weight-space-editing-ai-refusal-removal/) <sub>· Dec 14, 2026</sub>
-- [Tracing the Supply Chain of Predator Spyware Zero-Days](https://itstck.com/tracing-predator-spyware-zero-day-supply-chain/) <sub>· Dec 14, 2026</sub>
-- [Analysing the Systemic Fragility of Hyperscale Clouds](https://itstck.com/analysing-systemic-fragility-hyperscale-clouds/) <sub>· Dec 14, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Optimising AI Coding Agent Energy Efficiency in Production](https://itstck.com/optimising-ai-coding-agent-energy-efficiency/) <sub>· Dec 16, 2026</sub>
+- [Mitigate CVE-2026-123903: VMware vCenter Auth Bypass](https://itstck.com/cve-2026-123903-vmware-vcenter-auth-bypass/) <sub>· Dec 16, 2026</sub>
+- [Linux Kernel Performance Evolution: 5.10 to 7.4 Analysis](https://itstck.com/linux-kernel-performance-evolution-510-74/) <sub>· Dec 15, 2026</sub>
+- [Critical RCE Flaw in Schneider Electric Modicon PLCs](https://itstck.com/cve-2026-127148-schneider-electric-rce/) <sub>· Dec 15, 2026</sub>
+- [Analysing the AWS Aurora PostgreSQL to S3 Tables Integration](https://itstck.com/aws-aurora-postgresql-s3-tables-integration/) <sub>· Dec 15, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
