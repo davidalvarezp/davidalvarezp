@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Critical Cisco ASA and FTD RCE Flaw: CVE-2026-131524 Analysis](https://itstck.com/cisco-asa-ftd-rce-cve-2026-131524-patch/) <sub>· Dec 17, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Critical PHP RCE Vulnerabilities Fixed in mod_php](https://itstck.com/php-rce-cve-2026-150630-cve-2026-151113/) <sub>· Dec 17, 2026</sub>
+- [Critical Cisco ASA and FTD RCE Flaw: CVE-2026-131524 Analysis](https://itstck.com/cisco-asa-ftd-rce-cve-2026-131524-patch/) <sub>· Dec 17, 2026</sub>
 - [Optimising Linux Program Loading for Faster Execution](https://itstck.com/optimising-linux-program-loading-performance/) <sub>· Dec 17, 2026</sub>
 - [Cisco ASA and FTD Zero-Day CVE-2026-13152 Under Exploitation](https://itstck.com/cisco-asa-ftd-zero-day-cve-2026-13152/) <sub>· Dec 17, 2026</sub>
 - [CVE-2026-142383: FortiWeb Path Traversal Exploitation](https://itstck.com/fortinet-fortiweb-cve-2026-142383-path-traversal/) <sub>· Dec 16, 2026</sub>
-- [Mitigate CVE-2026-120017: SAP NetWeaver SAML Bypass](https://itstck.com/cve-2026-120017-sap-netweaver-saml-bypass/) <sub>· Dec 16, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
