@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Mitigate CVE-2026-151754 in Barracuda Email Gateways](https://itstck.com/cve-2026-151754-barracuda-email-gateway-exploit/) <sub>· Dec 18, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Mitel and Acronis Vulnerabilities: Urgent Patching Required](https://itstck.com/mitel-acronis-kev-vulnerabilities-remediation/) <sub>· Dec 19, 2026</sub>
+- [Optimising AIOps: Why Context Injection Beats Agentic Tooling](https://itstck.com/aiops-context-injection-vs-agentic-tooling/) <sub>· Dec 19, 2026</sub>
+- [Mitigate CVE-2026-151754 in Barracuda Email Gateways](https://itstck.com/cve-2026-151754-barracuda-email-gateway-exploit/) <sub>· Dec 18, 2026</sub>
 - [Optimising AI Agent Telemetry for Security Detections](https://itstck.com/optimising-ai-agent-telemetry-security-detections/) <sub>· Dec 18, 2026</sub>
 - [Critical PHP RCE Vulnerabilities Fixed in mod_php](https://itstck.com/php-rce-cve-2026-150630-cve-2026-151113/) <sub>· Dec 17, 2026</sub>
-- [Critical Cisco ASA and FTD RCE Flaw: CVE-2026-131524 Analysis](https://itstck.com/cisco-asa-ftd-rce-cve-2026-131524-patch/) <sub>· Dec 17, 2026</sub>
-- [Optimising Linux Program Loading for Faster Execution](https://itstck.com/optimising-linux-program-loading-performance/) <sub>· Dec 17, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
