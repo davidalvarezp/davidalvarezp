@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Analysing the RIPE NCC RPKI Trust Anchor Outage Impacts](https://itstck.com/analysing-ripe-ncc-rpki-outage-impacts/) <sub>· Dec 19, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Hardening Linux Kernel Speculative Helpers in 7.4](https://itstck.com/linux-kernel-speculative-helpers-hardening/) <sub>· Dec 20, 2026</sub>
+- [Analysing the RIPE NCC RPKI Trust Anchor Outage Impacts](https://itstck.com/analysing-ripe-ncc-rpki-outage-impacts/) <sub>· Dec 19, 2026</sub>
 - [Mitel and Acronis Vulnerabilities: Urgent Patching Required](https://itstck.com/mitel-acronis-kev-vulnerabilities-remediation/) <sub>· Dec 19, 2026</sub>
 - [Optimising AIOps: Why Context Injection Beats Agentic Tooling](https://itstck.com/aiops-context-injection-vs-agentic-tooling/) <sub>· Dec 19, 2026</sub>
 - [Mitigate CVE-2026-151754 in Barracuda Email Gateways](https://itstck.com/cve-2026-151754-barracuda-email-gateway-exploit/) <sub>· Dec 18, 2026</sub>
-- [Optimising AI Agent Telemetry for Security Detections](https://itstck.com/optimising-ai-agent-telemetry-security-detections/) <sub>· Dec 18, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
