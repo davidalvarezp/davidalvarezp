@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Analysing the MobileBackup Zero-Day CVE-2026-145459](https://itstck.com/analysing-mobilebackup-zero-day-cve-2026-145459/) <sub>· Dec 22, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Linux 7.5 Decouples Platform Profile From ACPI](https://itstck.com/linux-7-5-platform-profile-acpi-decoupling/) <sub>· Dec 22, 2026</sub>
+- [USPS Cyberattack Analysis: Confronting The Cabal Group](https://itstck.com/usps-cyberattack-the-cabal-analysis/) <sub>· Dec 22, 2026</sub>
+- [Analysing the MobileBackup Zero-Day CVE-2026-145459](https://itstck.com/analysing-mobilebackup-zero-day-cve-2026-145459/) <sub>· Dec 22, 2026</sub>
 - [Linux 7.5 Attestation Subsystem Architecture Explained](https://itstck.com/linux-7-5-attestation-subsystem-architecture/) <sub>· Dec 22, 2026</sub>
 - [Defending Against Agentic Offensive Frameworks &lpar;AOFs&rpar;](https://itstck.com/defending-against-agentic-offensive-frameworks/) <sub>· Dec 22, 2026</sub>
-- [Mastering Kubernetes 1.38 kubectl Preferences with kuberc](https://itstck.com/mastering-kubernetes-kubectl-preferences-kuberc/) <sub>· Dec 21, 2026</sub>
-- [Optimizing AI Agent Costs with Copilot Fusion Orchestration](https://itstck.com/optimizing-ai-agent-costs-copilot-fusion/) <sub>· Dec 20, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
