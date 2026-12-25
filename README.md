@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Scaling AWS Aurora with New Database Cluster Groups](https://itstck.com/scaling-aws-aurora-database-cluster-groups/) <sub>· Dec 25, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Mesa 27.0 Removes GFXSTREAM Vulkan Driver](https://itstck.com/mesa-27-0-removes-gfxstream-vulkan/) <sub>· Dec 25, 2026</sub>
+- [Scaling AWS Aurora with New Database Cluster Groups](https://itstck.com/scaling-aws-aurora-database-cluster-groups/) <sub>· Dec 25, 2026</sub>
 - [NVIDIA GSP vGPU Driver Rejection and Linux Kernel Strategy](https://itstck.com/nvidia-gsp-vgpu-kernel-driver-rejection/) <sub>· Dec 25, 2026</sub>
 - [ARTEX AI Agents: Autonomous Exploitation of DoD Systems](https://itstck.com/artex-ai-agents-dod-exploitation/) <sub>· Dec 24, 2026</sub>
 - [Analyse Attacker TTPs in Agentic Offensive Frameworks](https://itstck.com/analyse-attacker-ttp-agentic-offensive-frameworks/) <sub>· Dec 24, 2026</sub>
-- [CVE-2026-138442: ServiceNow Sandbox Escape Exploitation](https://itstck.com/servicenow-cve-2026-138442-sandbox-escape-analysis/) <sub>· Dec 23, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
