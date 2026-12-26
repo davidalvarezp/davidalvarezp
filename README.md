@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Analysing AWS Adaptive EBS Volumes and Multi-AZ Storage](https://itstck.com/aws-ebs-adaptive-volumes-multi-az-analysis/) <sub>· Dec 26, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Scaling ML Inference: Lessons from Netflix&#39;s Platform](https://itstck.com/scaling-ml-inference-platform-architecture/) <sub>· Dec 26, 2026</sub>
+- [Analysing the ARTEX AI Attack Framework and Implications](https://itstck.com/artex-ai-framework-threat-analysis/) <sub>· Dec 26, 2026</sub>
+- [2026 Internet Trends: Bots, AI Agents, and PQ-TLS Adoption](https://itstck.com/2026-internet-traffic-trends-bots-ai-pq-tls/) <sub>· Dec 26, 2026</sub>
+- [Analysing AWS Adaptive EBS Volumes and Multi-AZ Storage](https://itstck.com/aws-ebs-adaptive-volumes-multi-az-analysis/) <sub>· Dec 26, 2026</sub>
 - [Mesa 27.0 Removes GFXSTREAM Vulkan Driver](https://itstck.com/mesa-27-0-removes-gfxstream-vulkan/) <sub>· Dec 25, 2026</sub>
-- [Scaling AWS Aurora with New Database Cluster Groups](https://itstck.com/scaling-aws-aurora-database-cluster-groups/) <sub>· Dec 25, 2026</sub>
-- [NVIDIA GSP vGPU Driver Rejection and Linux Kernel Strategy](https://itstck.com/nvidia-gsp-vgpu-kernel-driver-rejection/) <sub>· Dec 25, 2026</sub>
-- [ARTEX AI Agents: Autonomous Exploitation of DoD Systems](https://itstck.com/artex-ai-agents-dod-exploitation/) <sub>· Dec 24, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
