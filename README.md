@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Linux 7.5 Hardens Driver Override for Kernel Stability](https://itstck.com/linux-7-5-driver-override-restrictions/) <sub>· Dec 27, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Lessons from Windows Printing: Why Legacy Code Endures](https://itstck.com/windows-printing-legacy-security-lessons/) <sub>· Dec 27, 2026</sub>
+- [Bend 2: Automating Formal Verification for AI-Driven Dev](https://itstck.com/bend-2-automated-formal-verification-ai/) <sub>· Dec 27, 2026</sub>
+- [Linux 7.5 Hardens Driver Override for Kernel Stability](https://itstck.com/linux-7-5-driver-override-restrictions/) <sub>· Dec 27, 2026</sub>
 - [Scaling ML Inference: Lessons from Netflix&#39;s Platform](https://itstck.com/scaling-ml-inference-platform-architecture/) <sub>· Dec 26, 2026</sub>
 - [Analysing the ARTEX AI Attack Framework and Implications](https://itstck.com/artex-ai-framework-threat-analysis/) <sub>· Dec 26, 2026</sub>
-- [2026 Internet Trends: Bots, AI Agents, and PQ-TLS Adoption](https://itstck.com/2026-internet-traffic-trends-bots-ai-pq-tls/) <sub>· Dec 26, 2026</sub>
-- [Analysing AWS Adaptive EBS Volumes and Multi-AZ Storage](https://itstck.com/aws-ebs-adaptive-volumes-multi-az-analysis/) <sub>· Dec 26, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
