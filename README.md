@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Analyse the Google Gemini AI Model Code Security Breach](https://itstck.com/google-gemini-ai-code-breach-analysis/) <sub>· Dec 29, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Analysing the CaravanCrawler AI Agent Hacking Campaign](https://itstck.com/caravancrawler-ai-agent-hacking-campaign/) <sub>· Dec 30, 2026</sub>
+- [Google AI model breach: lessons in cloud credential security](https://itstck.com/google-ai-model-code-theft-incident/) <sub>· Dec 30, 2026</sub>
+- [Analyse the Google Gemini AI Model Code Security Breach](https://itstck.com/google-gemini-ai-code-breach-analysis/) <sub>· Dec 29, 2026</sub>
 - [Mitigating Supply Chain Risks: The Citrix Cloud Breach](https://itstck.com/citrix-cloud-breach-cve-2026-90436-analysis/) <sub>· Dec 29, 2026</sub>
 - [Mitigating PaperCut Zero-Day Exploits: Technical Analysis](https://itstck.com/mitigating-papercut-zero-day-exploits/) <sub>· Dec 29, 2026</sub>
-- [Anthropic Claude Telemetry: Lessons for Enterprise Security](https://itstck.com/anthropic-claude-metadata-collection-privacy/) <sub>· Dec 29, 2026</sub>
-- [AI in Security: Lessons from a Year of Agentic Vulnerabilities](https://itstck.com/ai-security-lessons-agentic-vulnerabilities/) <sub>· Dec 28, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
