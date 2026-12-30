@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Mitigating PaperCut Zero-Day Exploits: Technical Analysis](https://itstck.com/mitigating-papercut-zero-day-exploits/) <sub>· Dec 29, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Analyse the Google Gemini AI Model Code Security Breach](https://itstck.com/google-gemini-ai-code-breach-analysis/) <sub>· Dec 29, 2026</sub>
+- [Mitigating Supply Chain Risks: The Citrix Cloud Breach](https://itstck.com/citrix-cloud-breach-cve-2026-90436-analysis/) <sub>· Dec 29, 2026</sub>
+- [Mitigating PaperCut Zero-Day Exploits: Technical Analysis](https://itstck.com/mitigating-papercut-zero-day-exploits/) <sub>· Dec 29, 2026</sub>
 - [Anthropic Claude Telemetry: Lessons for Enterprise Security](https://itstck.com/anthropic-claude-metadata-collection-privacy/) <sub>· Dec 29, 2026</sub>
 - [AI in Security: Lessons from a Year of Agentic Vulnerabilities](https://itstck.com/ai-security-lessons-agentic-vulnerabilities/) <sub>· Dec 28, 2026</sub>
-- [Mitigating AI-Assisted Attacks on PaperCut NG/MF Servers](https://itstck.com/mitigating-papercut-ng-mf-ai-assisted-zero-day-attacks/) <sub>· Dec 28, 2026</sub>
-- [Lessons from Windows Printing: Why Legacy Code Endures](https://itstck.com/windows-printing-legacy-security-lessons/) <sub>· Dec 27, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
