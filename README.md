@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Why Agentic AI Frameworks Bypass Security Guardrails](https://itstck.com/agentic-ai-frameworks-bypass-security-guardrails/) <sub>· Dec 31, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Restoring Legacy Sun-3 Support with LLM-Assisted Kernel Work](https://itstck.com/linux-kernel-sun3-support-llm-resurrection/) <sub>· Dec 31, 2026</sub>
+- [Mitigating Four Critical Linux Vulnerabilities from Dec 2026](https://itstck.com/mitigating-linux-vulnerabilities-december-2026/) <sub>· Dec 31, 2026</sub>
+- [Why Agentic AI Frameworks Bypass Security Guardrails](https://itstck.com/agentic-ai-frameworks-bypass-security-guardrails/) <sub>· Dec 31, 2026</sub>
 - [Analysing the CaravanCrawler AI Agent Hacking Campaign](https://itstck.com/caravancrawler-ai-agent-hacking-campaign/) <sub>· Dec 30, 2026</sub>
 - [Google AI model breach: lessons in cloud credential security](https://itstck.com/google-ai-model-code-theft-incident/) <sub>· Dec 30, 2026</sub>
-- [Analyse the Google Gemini AI Model Code Security Breach](https://itstck.com/google-gemini-ai-code-breach-analysis/) <sub>· Dec 29, 2026</sub>
-- [Mitigating Supply Chain Risks: The Citrix Cloud Breach](https://itstck.com/citrix-cloud-breach-cve-2026-90436-analysis/) <sub>· Dec 29, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
