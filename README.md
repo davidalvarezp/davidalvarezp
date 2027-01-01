@@ -153,11 +153,11 @@ Advanced Linux Hardening · Zero Trust for modern infrastructure · Enterprise-g
 
 **Latest on [ITSTCK](https://itstck.com)**, updated automatically every day:
 
-<!-- BLOG-POST-LIST:START -->- [Restoring Legacy Sun-3 Support with LLM-Assisted Kernel Work](https://itstck.com/linux-kernel-sun3-support-llm-resurrection/) <sub>· Dec 31, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Grok 5 and River-1: Scaling Efficiency and Open Weight Trends](https://itstck.com/grok-5-river-1-llm-scaling-analysis/) <sub>· Jan 1, 2027</sub>
+- [Standardizing AI Agent Trajectories with ATIF v2.0](https://itstck.com/standardizing-ai-agent-trajectories-atif-v2/) <sub>· Dec 31, 2026</sub>
+- [Anacron Backdoor CVE-2026-159651: Mitigation and Analysis](https://itstck.com/anacron-backdoor-cve-2026-159651-mitigation/) <sub>· Dec 31, 2026</sub>
+- [Restoring Legacy Sun-3 Support with LLM-Assisted Kernel Work](https://itstck.com/linux-kernel-sun3-support-llm-resurrection/) <sub>· Dec 31, 2026</sub>
 - [Mitigating Four Critical Linux Vulnerabilities from Dec 2026](https://itstck.com/mitigating-linux-vulnerabilities-december-2026/) <sub>· Dec 31, 2026</sub>
-- [Why Agentic AI Frameworks Bypass Security Guardrails](https://itstck.com/agentic-ai-frameworks-bypass-security-guardrails/) <sub>· Dec 31, 2026</sub>
-- [Analysing the CaravanCrawler AI Agent Hacking Campaign](https://itstck.com/caravancrawler-ai-agent-hacking-campaign/) <sub>· Dec 30, 2026</sub>
-- [Google AI model breach: lessons in cloud credential security](https://itstck.com/google-ai-model-code-theft-incident/) <sub>· Dec 30, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
